@@ -1,0 +1,91 @@
+.calc-box {
+  max-width: 300px;
+  margin: 100px auto;
+  background: #1f1f1f;
+  border: 1px solid #303030;
+  border-radius: 12px;
+  padding: 20px;
+}
+
+.calc-display {
+  background: #141414;
+  border: 1px solid #434343;
+  border-radius: 10px;
+  padding: 10px;
+  min-height: 100px;
+  margin-bottom: 16px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  word-break: break-all;
+}
+
+.status-error {
+  border-color: red;
+}
+
+.status-success {
+  border-color: green;
+}
+
+.expr-text {
+  font-size: 20px;
+  color: rgba(255, 255, 255, 0.85);
+}
+
+.res-text {
+  font-size: 24px;
+  font-weight: bold;
+  color: #13c2c2;
+}
+
+.calc-buttons-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 10px;
+}
+
+.calc-buttons-grid .ant-btn {
+  height: 50px;
+  font-size: 18px;
+  background: #141414;
+  border: 1px solid #434343;
+  color: #fff;
+  border-radius: 10px;
+}
+
+.calc-buttons-grid .btn-num:hover {
+  border-color: #13c2c2;
+  color: #13c2c2;
+}
+
+.calc-buttons-grid .btn-zero {
+  grid-column: span 3;
+}
+
+.calc-buttons-grid .btn-op {
+  background: #262626;
+  color: #13c2c2;
+}
+
+.calc-buttons-grid .btn-back {
+  width: 100%;
+  background: #262626;
+  color: #faad14;
+}
+
+.calc-buttons-grid .btn-c {
+  width: 100%;
+  background: #251013;
+  color: #f45e60;
+  border-color: #913335;
+}
+
+.calc-buttons-grid .btn-eq {
+  grid-row: span 2;
+  height: 110px;
+  background: #13c2c2;
+  color: #141414;
+  border-color: #13c2c2;
+  font-weight: bold;
+}
